@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1764943485431
+current_stage: None
+description: null
+last_updated_timestamp: 1764943485431
+name: bank-churn-classifier
+run_id: e4f9379ab0f043238b0dd970b138f5a4
+run_link: null
+source: file:///C:/Users/pc/Desktop/bank-churn-mlops/mlruns/957472895468921310/e4f9379ab0f043238b0dd970b138f5a4/artifacts/model
+status: READY
+status_message: null
+storage_location: file:///C:/Users/pc/Desktop/bank-churn-mlops/mlruns/957472895468921310/e4f9379ab0f043238b0dd970b138f5a4/artifacts/model
+user_id: null
+version: 1

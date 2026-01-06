@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/pc/Desktop/bank-churn-mlops/mlruns/957472895468921310/e4f9379ab0f043238b0dd970b138f5a4/artifacts
+end_time: 1764943485524
+entry_point_name: ''
+experiment_id: '957472895468921310'
+lifecycle_stage: active
+run_id: e4f9379ab0f043238b0dd970b138f5a4
+run_name: random-forest-v1
+run_uuid: e4f9379ab0f043238b0dd970b138f5a4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764943476086
+status: 3
+tags: []
+user_id: pc
